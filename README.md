@@ -16,10 +16,13 @@ Exploratory Data Analysis (EDA) and data visualization are performed to gain mea
 
 The project uses a European bank customer dataset containing customer information such as:
 
+-Year
+-CustomerId
+-Surname
+-CreditScore
+-Geography
 - Age
 - Gender
-- Geography
-- Credit Score
 - Tenure
 - Account Balance
 - Number of Products
